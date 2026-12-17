@@ -1,0 +1,26 @@
+CARCER PROJECT
+Copyright (C) 2026 the CARCER PROJECT contributors
+Licensed under the GNU General Public License, version 3 or (at your option)
+any later version. See LICENSE.
+
+This project contains or is derived from the following works.
+
+VODKA (https://github.com/skuza-oss/vodka)
+  The launcher (launcher/), its styles, palette, icons and layout, the
+  scripts' structure, and the installer script are adapted from VODKA by
+  skuza and contributors. GPL-3.0-or-later. VODKA itself derives from larp
+  and the projects credited in its README.
+
+PS2Recomp (https://github.com/ran-j/PS2Recomp)
+  third_party/PS2Recomp, included as a git submodule and, in releases, as the
+  ps2xRuntime, ps2xIOP and Ghidra export script sources plus a built
+  ps2_recomp.exe. GPL-3.0. Its own third-party notices are in its source tree.
+
+Archivo (launcher/src/fonts)
+  SIL Open Font License 1.1, see launcher/src/fonts/OFL.txt.
+
+Built at build time on the user's PC, not distributed:
+  raylib 5.5 (zlib), Dear ImGui (MIT) and rlImGui (zlib), fetched by CMake.
+
+Manhunt is a trademark of its owners. This project is not affiliated with or
+endorsed by them, and it contains none of their files.
