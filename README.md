@@ -1,4 +1,5 @@
 # Carcer-Project
+PLEASE NOTE THAT YOU NEED YOUR OWN COPY OF THE GAME!!!
 <img width="452" height="678" alt="mh" src="https://github.com/user-attachments/assets/6d87a204-f0de-49a9-8ad0-57e2802e3289" />
 THIS IS A MANHUNT 1 RECOMPILED PROJECT! ALL CREDIT TO SZUKA-OSS VODKA FOR THE MOST COMPACT AND PERFECT LAUNCHER. 
 
